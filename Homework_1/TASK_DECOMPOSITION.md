@@ -43,3 +43,21 @@ Each completed task is verified, marked complete in this file, and committed wit
 1. `docs(homework-1): add WCAG 2.2 AA TASK_DECOMPOSITION.md`
 2. `docs(homework-1): add AI_RULES.md engineering guardrails`
 
+## Current status
+
+- [x] T01 — Phase 1 documentation and guardrails committed and pushed.
+- [x] T02 — React/Vite/TypeScript strict bootstrap verified with production build.
+- [x] T03 — Zod schemas and typed API client added.
+- [x] T04 — StrictMode app shell and responsive evidence-board design added.
+- [x] T05 — Keyboard-accessible Incident Stories carousel added.
+- [x] T06 — Semantic evidence post cards with lazy media and `aria-pressed` added.
+- [x] T07 — Pusher delta-sync hook with duplicate prevention and teardown added.
+- [x] T08 — Native `FormData` upload with progress, validation, and optimistic insertion added.
+- [x] T09 — Express server bootstrap and environment template added.
+- [x] T10 — Mongoose Post model with timestamps and descending index added.
+- [x] T11 — Firebase Bearer verification middleware added.
+- [x] T12 — Public GET and protected POST post routes added.
+- [x] T13 — Protected `/api/v2/media/sign` and `/sign-cloudinary` routes added.
+- [ ] T14 — Final integration/security verification.
+- [ ] T15 — Vietnamese AI failure audit and final commit.
+
