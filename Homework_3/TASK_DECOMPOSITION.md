@@ -48,5 +48,5 @@ All Homework 3 source and documentation stays under `Homework_3/`. The only repo
 - [x] T09 - Root GitHub Actions quality workflow added.
 - [x] T10 - Portfolio README and deployment placeholder added.
 - [x] T11 - Typecheck, lint, test, build, E2E, and secret scans passed.
-- [ ] T12 - AI failure audit pending.
+- [x] T12 - AI failure audit completed with five verified defects/discrepancies.
 
