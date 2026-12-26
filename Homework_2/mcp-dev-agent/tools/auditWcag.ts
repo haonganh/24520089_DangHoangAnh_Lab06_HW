@@ -3,8 +3,6 @@ import { z } from 'zod';
 import type { McpServer } from '@modelcontextprotocol/server';
 import { ViolationSchema, errorResult, type A11ySnapshotNode, type ToolTextResult, type Violation } from '../src/types.js';
 
-const AuditInputSchema = z.object({ url: z.string().url() });
-
 const walkSnapshot = (node: A11ySnapshotNode, violations: Violation[], headingLevels: number[]): void => {
   const role = node.role?.toLowerCase();
   if (role === 'button' && !node.name?.trim()) violations.push({ type: 'unlabeled-button', message: 'Button has no accessible name.', selector: 'role=button' });

@@ -2,13 +2,6 @@ import { z } from 'zod';
 import type { McpServer } from '@modelcontextprotocol/server';
 import { ViolationSchema, errorResult, type ToolTextResult, type Violation } from '../src/types.js';
 
-const PatchInputSchema = z.object({
-  filePath: z.string().min(1),
-  source: z.string(),
-  violations: z.array(ViolationSchema),
-  apply: z.boolean().default(false),
-});
-
 const patchForViolation = (violation: Violation): string => {
   if (violation.type === 'unlabeled-button') return '+ <button aria-label="Describe this action">';
   if (violation.type === 'missing-label') return '+ <label htmlFor="control-id">Control label</label>';

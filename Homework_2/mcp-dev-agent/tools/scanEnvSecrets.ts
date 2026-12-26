@@ -4,11 +4,6 @@ import { z } from 'zod';
 import type { McpServer } from '@modelcontextprotocol/server';
 import { ScanFindingSchema, errorResult, type ScanFinding, type ToolTextResult } from '../src/types.js';
 
-const ScanInputSchema = z.object({
-  root: z.string().default(process.cwd()),
-  paths: z.array(z.string()).default(['.env', 'src', 'server', 'config']),
-});
-
 const SECRET_PATTERNS: readonly RegExp[] = [
   /(?:api[_-]?key|access[_-]?token|secret|private[_-]?key)\s*[:=]\s*["']?(?!replace|your-|example|changeme)[A-Za-z0-9_\-/+=]{16,}/i,
   /(?:sk|pk)_(?:live|test)_[A-Za-z0-9]{12,}/,
