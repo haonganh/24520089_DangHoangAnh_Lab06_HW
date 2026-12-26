@@ -1,0 +1,25 @@
+{
+  "name": "mcp-dev-agent-homework-2",
+  "private": true,
+  "version": "2.0.0",
+  "type": "module",
+  "scripts": {
+    "build": "tsc --noEmit",
+    "test": "vitest run",
+    "dev:stdio": "tsx mcp-dev-agent/src/index.ts",
+    "dev:http": "tsx mcp-dev-agent/http.ts"
+  },
+  "dependencies": {
+    "@modelcontextprotocol/server": "latest",
+    "@modelcontextprotocol/node": "latest",
+    "ai": "latest",
+    "playwright": "latest",
+    "zod": "^4.0.0"
+  },
+  "devDependencies": {
+    "@types/node": "latest",
+    "tsx": "latest",
+    "typescript": "latest",
+    "vitest": "latest"
+  }
+}
