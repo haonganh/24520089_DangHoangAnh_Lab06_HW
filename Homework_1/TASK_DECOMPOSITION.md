@@ -58,6 +58,6 @@ Each completed task is verified, marked complete in this file, and committed wit
 - [x] T11 — Firebase Bearer verification middleware added.
 - [x] T12 — Public GET and protected POST post routes added.
 - [x] T13 — Protected `/api/v2/media/sign` and `/sign-cloudinary` routes added.
-- [ ] T14 — Final integration/security verification.
-- [ ] T15 — Vietnamese AI failure audit and final commit.
+- [x] T14 — Final integration/security verification completed.
+- [x] T15 — AI failure audit completed with three verified defects.
 
