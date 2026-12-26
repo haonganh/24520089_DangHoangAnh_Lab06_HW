@@ -50,5 +50,5 @@ All implementation files for this assignment live under `Homework_2/`. The only 
 - [x] T09 - Bounded `ToolLoopAgent` controller added.
 - [x] T10 - Unit tests for tools, approval safety, and Origin rejection added.
 - [x] T11 - Typecheck, tests, and static scans passed.
-- [ ] T12 - AI failure audit pending.
+- [x] T12 - AI failure audit completed with four verified issues/discrepancies.
 
