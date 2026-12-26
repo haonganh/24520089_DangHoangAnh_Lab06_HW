@@ -37,3 +37,18 @@ All implementation files for this assignment live under `Homework_2/`. The only 
 1. `docs(homework-2): add WCAG 2.2 AA TASK_DECOMPOSITION.md`
 2. `docs(homework-2): add AI_RULES.md and update root AGENTS.md`
 
+## Current status
+
+- [x] T01 - Phase 1 governance committed and pushed.
+- [x] T02 - Strict TypeScript/MCP v2 bootstrap and test runner added.
+- [x] T03 - Typed MCP server factory and shared result types added.
+- [x] T04 - Read-only secret scanner added.
+- [x] T05 - Read-only Playwright WCAG audit and snapshot parser added.
+- [x] T06 - Approval-gated unified diff proposal tool added.
+- [x] T07 - MCP v2 stdio registration and stderr-only diagnostics added.
+- [x] T08 - Loopback-only Streamable HTTP with Origin 403 guard added.
+- [x] T09 - Bounded `ToolLoopAgent` controller added.
+- [x] T10 - Unit tests for tools, approval safety, and Origin rejection added.
+- [x] T11 - Typecheck, tests, and static scans passed.
+- [ ] T12 - AI failure audit pending.
+
