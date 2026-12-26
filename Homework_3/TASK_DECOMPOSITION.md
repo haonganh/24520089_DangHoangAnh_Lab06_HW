@@ -35,3 +35,18 @@ All Homework 3 source and documentation stays under `Homework_3/`. The only repo
 1. `docs(homework-3): add WCAG 2.2 AA TASK_DECOMPOSITION.md`
 2. `docs(homework-3): add AI_RULES.md engineering guardrails`
 
+## Current status
+
+- [x] T01 - Phase 1 docs committed and pushed.
+- [x] T02 - React/Vite/Sentry/CI tooling bootstrap verified.
+- [x] T03 - Explicit match, standings, streak, delta, and story types added.
+- [x] T04 - Sentry tracing and real Core Web Vitals callbacks added.
+- [x] T05 - Accessible streak banner and semantic standings table added.
+- [x] T06 - Responsive dashboard and fan reaction stories added.
+- [x] T07 - Seven Vitest streak-edge regression tests pass.
+- [x] T08 - Two Playwright E2E tests pass.
+- [x] T09 - Root GitHub Actions quality workflow added.
+- [x] T10 - Portfolio README and deployment placeholder added.
+- [x] T11 - Typecheck, lint, test, build, E2E, and secret scans passed.
+- [ ] T12 - AI failure audit pending.
+
